@@ -1,0 +1,1274 @@
+[
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-732"
+    },
+    "effectiveDateTime": "2026-01-18T21:23:54.961Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.9544816081416018,\"y\":0.7510150032865445},{\"x\":0.578547671440486,\"y\":0.6780989141243362},{\"x\":0.11031128731167483,\"y\":0.6918292048819652},{\"x\":0.2947001337738955,\"y\":0.576896478316131},{\"x\":0.6256880131321739,\"y\":0.11188676168773937}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "0895fc2ae69120319e6a10dd9634ea5f037c6879193ca27cd92c4d46d3791288",
+      "receivedAt": "2026-01-18T21:23:55.177Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-602"
+    },
+    "effectiveDateTime": "2026-01-18T21:23:59.975Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.8293623027087325,\"y\":0.9137874007730583},{\"x\":0.14197076572738032,\"y\":0.18314562893475095},{\"x\":0.9471076693429503,\"y\":0.836829190457325},{\"x\":0.5343683569291974,\"y\":0.3174483849185068},{\"x\":0.25056107047698106,\"y\":0.3643043395778497}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "d389f4f87dff3f0ea31eecf0307e95e2baaa25ba4feb653fb144f34523f43454",
+      "receivedAt": "2026-01-18T21:23:59.980Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-492"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:04.974Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.5283873548379806,\"y\":0.6003050226084927},{\"x\":0.16931643602162405,\"y\":0.6734857701740973},{\"x\":0.6779961784498716,\"y\":0.9833235713953121},{\"x\":0.3345004336656995,\"y\":0.4333646003695535},{\"x\":0.8387685929933321,\"y\":0.14793546385447653}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "c653843b7aaf6c7b2ab60cb02b6b63ef0bf93e1ac4bfb3f16df98149a37e9c16",
+      "receivedAt": "2026-01-18T21:24:04.981Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-865"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:09.974Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.16090575095192927,\"y\":0.08678621718835577},{\"x\":0.4229294449387787,\"y\":0.3298890804892719},{\"x\":0.1417305602206994,\"y\":0.05946022226106995},{\"x\":0.5902267379746037,\"y\":0.9067913815431958},{\"x\":0.609297501273829,\"y\":0.5998438495861734}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "a4b15275e915ffd059a041c675bb1a6197f04af80f1229ae1475894931a1d64e",
+      "receivedAt": "2026-01-18T21:24:09.980Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-054"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:14.973Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.8943012920641569,\"y\":0.4020496095418019},{\"x\":0.009794295121457353,\"y\":0.6896195211003098},{\"x\":0.6024185606279802,\"y\":0.20003522631198722},{\"x\":0.3938737874143885,\"y\":0.15686053027686409},{\"x\":0.01779452359712863,\"y\":0.9267435975364985}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "4d47b8b59780fab15cec9788a7dfd41d4eb346381fcae868249719b70bfab1c1",
+      "receivedAt": "2026-01-18T21:24:14.979Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-067"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:19.973Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.051302777353336215,\"y\":0.8224105766525521},{\"x\":0.21609371695352608,\"y\":0.5898018419496158},{\"x\":0.20971030928815382,\"y\":0.5174086276208963},{\"x\":0.5586561257354804,\"y\":0.28186419762044446},{\"x\":0.9374606799417021,\"y\":0.17047864778034316}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "c21fa416924439023b348166fe0d8acf8e3997c510f53e144c3de9b6ea682763",
+      "receivedAt": "2026-01-18T21:24:19.979Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-845"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:24.973Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.6235527481940544,\"y\":0.2990044386689614},{\"x\":0.45721884358235254,\"y\":0.42455152662422224},{\"x\":0.978129612175713,\"y\":0.6855110198743423},{\"x\":0.7223914777670954,\"y\":0.8007299729791553},{\"x\":0.11738281423265917,\"y\":0.0008280066654557938}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "8ffa2c630c99b1dcfc87145147bd945c16f0df7514e4f221066036ddf5912edb",
+      "receivedAt": "2026-01-18T21:24:24.980Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-064"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:29.973Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.3695228988848146,\"y\":0.4298821392015698},{\"x\":0.6759323615628118,\"y\":0.7496052369886563},{\"x\":0.19634582133669798,\"y\":0.4928609074740926},{\"x\":0.9836359879121721,\"y\":0.9209137475753735},{\"x\":0.1896976384425656,\"y\":0.7063375038631242}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "ba0b8253df7e76d5a1fb95830fb2e6546c0ecd947d9a3c8f650ba47c4b8373d5",
+      "receivedAt": "2026-01-18T21:24:29.980Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-098"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:34.973Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.764391993617135,\"y\":0.27148241863007216},{\"x\":0.06404979094302321,\"y\":0.356552726759095},{\"x\":0.2762699190554846,\"y\":0.35390630709160853},{\"x\":0.9395792394215567,\"y\":0.37394082065129575},{\"x\":0.8588153668275945,\"y\":0.8133528625301215}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "e3b315bf33e0cd2aeed40221acfd4d1c14e1720c2c2746380af0304ad26b962f",
+      "receivedAt": "2026-01-18T21:24:34.980Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-598"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:39.973Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.6372743930826305,\"y\":0.26041004524157774},{\"x\":0.21284518761084426,\"y\":0.3746139012250044},{\"x\":0.7931680244338138,\"y\":0.4423175928246693},{\"x\":0.6567609394398323,\"y\":0.23631368828799637},{\"x\":0.8927170563677093,\"y\":0.2330136165560125}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "17af4a53176e874ecc99219b4773a4e92e8c1831bba6a5cc9c461ea457364f72",
+      "receivedAt": "2026-01-18T21:24:39.979Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-984"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:45.580Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.609756829747294,\"y\":0.6042685976627721},{\"x\":0.9652811222275965,\"y\":0.3119902771202271},{\"x\":0.579763433272188,\"y\":0.032561912101766066},{\"x\":0.10695484248400444,\"y\":0.04492963510726544},{\"x\":0.14957299394066803,\"y\":0.08218851348045142}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "ae05c5ae0d178b9afe0a802eb2729a5e24ad410d3a40fcea84fc066ed9add0cf",
+      "receivedAt": "2026-01-18T21:24:45.597Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-442"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:50.579Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.0887958257225282,\"y\":0.5681360661505025},{\"x\":0.45807885497728684,\"y\":0.583719425534884},{\"x\":0.3794124727343743,\"y\":0.04973351627381939},{\"x\":0.6217510638259529,\"y\":0.7638386860978794},{\"x\":0.8064801184603425,\"y\":0.5607780825534142}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "8598fff3d057e1a3fcfefbb6312e8a2eb47dc6a6625df839ce0ee557665d82cb",
+      "receivedAt": "2026-01-18T21:24:50.588Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-602"
+    },
+    "effectiveDateTime": "2026-01-18T21:24:55.581Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.22477149218839565,\"y\":0.738447766360152},{\"x\":0.7670308653543332,\"y\":0.5231562837641824},{\"x\":0.7781363159927149,\"y\":0.7060748292698255},{\"x\":0.22746733286809928,\"y\":0.1883157188116189},{\"x\":0.9028483541609179,\"y\":0.8990351190789557}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "247e0bf3747839056b7f0b464cd5c9adebc41c0c1979c8614c3a9ce8c2612bd3",
+      "receivedAt": "2026-01-18T21:24:55.587Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-341"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:00.579Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.849284115095704,\"y\":0.1490886159880116},{\"x\":0.7284740531999727,\"y\":0.10776919487648517},{\"x\":0.1271827823454178,\"y\":0.06812908240178117},{\"x\":0.007776759569124159,\"y\":0.8996171908220817},{\"x\":0.5542977351412952,\"y\":0.1594250516411242}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "ff4a3ff8296fc4ff2f127878ef2a8a9047d7942f066bb62b4dadff60bf9370d5",
+      "receivedAt": "2026-01-18T21:25:00.587Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-604"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:05.590Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.9563923701707437,\"y\":0.2348175154855935},{\"x\":0.07629214008310159,\"y\":0.3985106095756006},{\"x\":0.7499379862438105,\"y\":0.4296342972735},{\"x\":0.9866233088912233,\"y\":0.9424019307749879},{\"x\":0.26101175649765784,\"y\":0.852031756917223}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "f84978b2881bab6d51312266fa0ab60e41b56c182db3198b937e92af898fd261",
+      "receivedAt": "2026-01-18T21:25:05.606Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-858"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:10.579Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.3563874482858356,\"y\":0.8163258520309931},{\"x\":0.1021524154937401,\"y\":0.8379329575085516},{\"x\":0.31384070075697157,\"y\":0.12132413399059272},{\"x\":0.7031325080181313,\"y\":0.7404133186292601},{\"x\":0.6183994523101867,\"y\":0.8029135739311333}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "4197c33d49dc9a575f12788b8c62c5758bb6129261016f22207cd44d773b3253",
+      "receivedAt": "2026-01-18T21:25:10.583Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-736"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:15.579Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.8027988396331436,\"y\":0.711764431609408},{\"x\":0.26844611719360223,\"y\":0.09115945074986687},{\"x\":0.4912891602940739,\"y\":0.6160923201443124},{\"x\":0.289474685862693,\"y\":0.502038042597191},{\"x\":0.6467253486939362,\"y\":0.6794545096253429}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "1cae27acf39d0b7837cc71ace9359806c92adad793fce8275255567f57308ef0",
+      "receivedAt": "2026-01-18T21:25:15.583Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-960"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:19.970Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.9271104993353946,\"y\":0.8812142132959193},{\"x\":0.4580836861944313,\"y\":0.8329510995822261},{\"x\":0.9501294285351979,\"y\":0.9690010389741036},{\"x\":0.48788374280805413,\"y\":0.5000245594208027},{\"x\":0.3493878420366342,\"y\":0.3778903157469856}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "ed82d494c7061c39b2a39b2e5c663faede3bd2f9979feedc17c04c94851899f6",
+      "receivedAt": "2026-01-18T21:25:19.976Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-557"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:24.970Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.922302395244247,\"y\":0.28185934147927094},{\"x\":0.2885651504126965,\"y\":0.9284962323898034},{\"x\":0.2885339174891032,\"y\":0.9307461130256676},{\"x\":0.3261021323906257,\"y\":0.6471711511609454},{\"x\":0.5145534823820017,\"y\":0.26604943073294296}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "faceebc3e8caf598f22cf97d21d92085d8e5b850ec680fb59410bec30f9ee43f",
+      "receivedAt": "2026-01-18T21:25:24.976Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-256"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:29.970Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.47608859366710987,\"y\":0.8383123887685449},{\"x\":0.9703907179946614,\"y\":0.14114201572709795},{\"x\":0.7461090550260274,\"y\":0.38218748335139163},{\"x\":0.008949024886746093,\"y\":0.9603971942594048},{\"x\":0.9367344492843821,\"y\":0.3599877684489927}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "022a43d4b3ab70b9359ca37ecdf21614a94e0f0409775e21487c36f7cc56007e",
+      "receivedAt": "2026-01-18T21:25:29.976Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-297"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:34.970Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.9831245773389945,\"y\":0.20619079895669812},{\"x\":0.934103742372692,\"y\":0.13755452300972537},{\"x\":0.4718776591384344,\"y\":0.5527120635462724},{\"x\":0.6656491010616072,\"y\":0.42362371618942607},{\"x\":0.7446950043983505,\"y\":0.5642552686143719}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "6ed8e70d8590d7fd79ed1111a246b0423976181752873e6caba4395e45dccd3a",
+      "receivedAt": "2026-01-18T21:25:34.975Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-494"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:39.970Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.17375962948664214,\"y\":0.4213505802586631},{\"x\":0.49946881993791725,\"y\":0.5996957484261638},{\"x\":0.8761538295429172,\"y\":0.1857002183169768},{\"x\":0.2863629490873355,\"y\":0.8979088678469355},{\"x\":0.5135419591777303,\"y\":0.7852118833283259}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "8ef42a6b5086e68fec8929b233553c9a9d40a4c9476f974b70bb18c1a447162a",
+      "receivedAt": "2026-01-18T21:25:39.976Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-643"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:45.578Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.7734914296965507,\"y\":0.3009583414023904},{\"x\":0.30363092138321535,\"y\":0.6173543477120083},{\"x\":0.39110061139112506,\"y\":0.2000745279613967},{\"x\":0.5572290241281821,\"y\":0.5758028249130445},{\"x\":0.9912137836245087,\"y\":0.9841439227294859}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "5ed6ce9ded80ff6765ca9e0d51f6570ca1e0f81fa67c1290f5d32ca1c62e7df2",
+      "receivedAt": "2026-01-18T21:25:45.595Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-309"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:50.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.928580679275655,\"y\":0.08639181114399652},{\"x\":0.6186566826845994,\"y\":0.409459099492814},{\"x\":0.26036306660781694,\"y\":0.8827843421810974},{\"x\":0.5330399475862978,\"y\":0.33146241182457004},{\"x\":0.612769037692423,\"y\":0.4496094859735653}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "eb57335475208e5dc157202fffe70599d0d754514811e1ef9b9ecdeb91f482cf",
+      "receivedAt": "2026-01-18T21:25:50.581Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-767"
+    },
+    "effectiveDateTime": "2026-01-18T21:25:55.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.4776940711820008,\"y\":0.36502430938283825},{\"x\":0.5374585011429779,\"y\":0.2618607990116256},{\"x\":0.18086193726637767,\"y\":0.40483093769317935},{\"x\":0.7644050765663774,\"y\":0.8183479855872506},{\"x\":0.015396483821423224,\"y\":0.18918143346694394}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "71838bba8e8607c26ddbeec22353b5525d01284aeab7fa77809b1e2d26e8620c",
+      "receivedAt": "2026-01-18T21:25:55.580Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-849"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:00.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.47454279770153707,\"y\":0.3675783896577165},{\"x\":0.49175290507567204,\"y\":0.8835590788128717},{\"x\":0.6445206679280244,\"y\":0.7416006303793189},{\"x\":0.4803402888671824,\"y\":0.5536721099980054},{\"x\":0.17186866547318702,\"y\":0.13695556172245238}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "3138eb539f8f207909f3e4c73831bf8b3b8f0135b375c693a8a5703f0ca9314f",
+      "receivedAt": "2026-01-18T21:26:00.579Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-932"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:05.580Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.2889140513574916,\"y\":0.14929037559600322},{\"x\":0.3504361167865119,\"y\":0.9336235004012001},{\"x\":0.0949104647071084,\"y\":0.8151850389368342},{\"x\":0.00621121384011869,\"y\":0.251755901284029},{\"x\":0.9982450895054197,\"y\":0.3317229650355833}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "ae680f475381429b2317f9a48abee83edc82e68bcaf42eb2e39cc9636407323f",
+      "receivedAt": "2026-01-18T21:26:05.686Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-079"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:10.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.5577277720025404,\"y\":0.11932905610323852},{\"x\":0.31062887599990696,\"y\":0.5595348916040436},{\"x\":0.5382887467091629,\"y\":0.5795752493139568},{\"x\":0.676384888919985,\"y\":0.4583388921694953},{\"x\":0.5550724670382254,\"y\":0.22759625365013525}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "5a55366f22c8236a0d7f491b7ad529105eb9ea695fefb25d5fc0eaf49ec70bbd",
+      "receivedAt": "2026-01-18T21:26:10.581Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-802"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:15.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.19947583204397845,\"y\":0.14009051112066018},{\"x\":0.7301573353611196,\"y\":0.7333178681103291},{\"x\":0.4185557861189242,\"y\":0.5016419072475343},{\"x\":0.316955414801516,\"y\":0.417010394640315},{\"x\":0.5660949549806612,\"y\":0.7315419024898913}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "0d9847cb635cf5db989baad4cda3641f65552b3448dc35f3f9eb897c9162190b",
+      "receivedAt": "2026-01-18T21:26:15.584Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-490"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:20.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.07409002201261183,\"y\":0.9540643317212544},{\"x\":0.44502110367201475,\"y\":0.34761343764713526},{\"x\":0.26263373073417184,\"y\":0.48482112952472045},{\"x\":0.5609906542736166,\"y\":0.43953842065416837},{\"x\":0.30623181978768754,\"y\":0.8857511114914071}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "97c83fc071ddf85100bfa6c3cfd725af8698cb1cfbad9f41d7152b1bb4f7fd83",
+      "receivedAt": "2026-01-18T21:26:20.580Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-641"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:25.576Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.4515607335292299,\"y\":0.11733594595898533},{\"x\":0.7549147218576371,\"y\":0.13351368783004391},{\"x\":0.48746474070850443,\"y\":0.7442339511503377},{\"x\":0.019728395740304938,\"y\":0.5166856347626233},{\"x\":0.28526732712349834,\"y\":0.0663201649312618}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "411ef71ba31d0e1eff6300076a65c0d35686e98045314280f15df4c35b6a1701",
+      "receivedAt": "2026-01-18T21:26:25.580Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-633"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:30.577Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.11811884128230254,\"y\":0.7275443898033024},{\"x\":0.4599551939220241,\"y\":0.43226154210981615},{\"x\":0.39662009413546817,\"y\":0.45107406021593566},{\"x\":0.33576682350697185,\"y\":0.5212961006891161},{\"x\":0.21679841309202474,\"y\":0.7244166744399028}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "a0b6f095885d73a259b4154ea3b116be1ea3f049e3eb8ede2eacd0fa7a6a5c3c",
+      "receivedAt": "2026-01-18T21:26:30.581Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-823"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:35.575Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.43058599369369177,\"y\":0.6458962463044338},{\"x\":0.29170733774417423,\"y\":0.12141191255170625},{\"x\":0.16496437765224503,\"y\":0.6356111278740902},{\"x\":0.1252704451863943,\"y\":0.04811579686020351},{\"x\":0.5867615614388277,\"y\":0.26362596131344274}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "71a0f3fac36e3ced4a8c6e39143660cae4674bf60a67adf41af044aec6e74701",
+      "receivedAt": "2026-01-18T21:26:35.579Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-707"
+    },
+    "effectiveDateTime": "2026-01-18T21:26:40.576Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.7999801195084979,\"y\":0.21678234781239314},{\"x\":0.006128427641095446,\"y\":0.8631970780348657},{\"x\":0.47880466653673126,\"y\":0.21286601577363173},{\"x\":0.2872849727995551,\"y\":0.20422855566275422},{\"x\":0.39049543356745386,\"y\":0.29719449377997864}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "effd7f0908f34bf5476ccda2feed7fefd9ec0847a8e368d69f14784ed13117b1",
+      "receivedAt": "2026-01-18T21:26:40.582Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-383"
+    },
+    "effectiveDateTime": "2026-01-18T21:27:23.584Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.41596776434334815,\"y\":0.3501372038950453},{\"x\":0.6967520124744947,\"y\":0.811761515308148},{\"x\":0.7240605078658591,\"y\":0.49145246081106597},{\"x\":0.08064267794417224,\"y\":0.6987150738530281},{\"x\":0.25567077428049445,\"y\":0.8544337940712404}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "6fbc5f133c7a3b76a3ef49ad0de165a534dd51718490b48d3bef277ffab3b788",
+      "receivedAt": "2026-01-18T21:27:23.596Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-270"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:02.249Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.9518874355051496,\"y\":0.3494572128003376},{\"x\":0.8539175317907963,\"y\":0.7633961739520495},{\"x\":0.40589123876958644,\"y\":0.8339109951610962},{\"x\":0.14977760089964165,\"y\":0.09896873425641317},{\"x\":0.13907708069610614,\"y\":0.580382905142712}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "a19fa370cc223938686d0c59975f905cbab29070874ac1e10bb4a17418654eb0",
+      "receivedAt": "2026-01-18T21:28:02.354Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-535"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:04.963Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.31493704552185964,\"y\":0.7203902425544731},{\"x\":0.8320850422446305,\"y\":0.8629315726027128},{\"x\":0.31741158322885643,\"y\":0.2781738986356467},{\"x\":0.3221875746047297,\"y\":0.08393490323269981},{\"x\":0.6894260605190174,\"y\":0.27681409002957846}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "1a08bd2f5b64a9c0a62a8f153ba9eda502ac6af53f41aaf66f51f0a22cc600e3",
+      "receivedAt": "2026-01-18T21:28:04.968Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-763"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:10.572Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.6293817376966765,\"y\":0.3891601552903532},{\"x\":0.8371812368753104,\"y\":0.895630516355922},{\"x\":0.4307252603422559,\"y\":0.6897441426397104},{\"x\":0.4078857557547969,\"y\":0.32990116465255703},{\"x\":0.8788602188646012,\"y\":0.15635998386997507}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "32e1c487eb7f9616da44048cc69e0d632ba02b649d390f8c49368c492f461432",
+      "receivedAt": "2026-01-18T21:28:10.584Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-094"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:15.571Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.1479159842311466,\"y\":0.6166766512308315},{\"x\":0.7652736287199378,\"y\":0.17380433635868786},{\"x\":0.6758473229468459,\"y\":0.8039642929415892},{\"x\":0.8466974161962583,\"y\":0.4626141057749007},{\"x\":0.18259924653521853,\"y\":0.07425645544099657}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "af7bdb3969d9fd3482adf0056fa34af109145ed7eabdbb0fe7fbac8c2f20c9a3",
+      "receivedAt": "2026-01-18T21:28:15.575Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-839"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:20.572Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.8391373023090453,\"y\":0.3643705139953788},{\"x\":0.12728758669163376,\"y\":0.7360151716162228},{\"x\":0.10203761182853222,\"y\":0.7476418135074248},{\"x\":0.5780831829311506,\"y\":0.7885205621211923},{\"x\":0.08556214709541687,\"y\":0.3456137796189741}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "79ce9cafad06274eaa46684ca2e791fae5bb258c1d5f4dd1a032ec2c60f83e08",
+      "receivedAt": "2026-01-18T21:28:20.577Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-380"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:25.575Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.6313661712413751,\"y\":0.20641756297045188},{\"x\":0.6443321935444181,\"y\":0.04970021388057977},{\"x\":0.45605753201318155,\"y\":0.20511833437847016},{\"x\":0.013679774365595643,\"y\":0.5966637952893219},{\"x\":0.38411497763337055,\"y\":0.08650445044432398}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "1a979a783ad9050d6645d9b3dab528b94a3a72a8b7e6200e4cf71f23bcb5cd3b",
+      "receivedAt": "2026-01-18T21:28:25.588Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-107"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:30.572Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.8940671086698541,\"y\":0.8073072829892189},{\"x\":0.0776950389443044,\"y\":0.7713961713929243},{\"x\":0.36324877030777825,\"y\":0.6634220109875568},{\"x\":0.8220845644236868,\"y\":0.757618156409725},{\"x\":0.9049135391524112,\"y\":0.634838881378446}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "c6067b20aa6c2cf15aeac0e2d3bf9ca817cfa55816b6115936fc98ad8adbf014",
+      "receivedAt": "2026-01-18T21:28:30.577Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-539"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:35.574Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.48399058409195195,\"y\":0.39559944267760294},{\"x\":0.745092466529299,\"y\":0.5976378037717562},{\"x\":0.6376833345267399,\"y\":0.683244135281857},{\"x\":0.31815265289325434,\"y\":0.9221333356325963},{\"x\":0.021683063794214474,\"y\":0.46690244884567733}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "68101573f8287e871ae190a3732a3632cb86153e774be5a7ffaa393082cc1c66",
+      "receivedAt": "2026-01-18T21:28:35.580Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-531"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:40.572Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.2709490865144877,\"y\":0.9890087664145825},{\"x\":0.9610778458775857,\"y\":0.7079492500537582},{\"x\":0.8583021874302076,\"y\":0.5555181357553989},{\"x\":0.927764382238844,\"y\":0.29504396405474864},{\"x\":0.2523882270709803,\"y\":0.6840492058715831}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "5fbf6b0b42689c334f62e26b44adfae464b4157fe95fb076d3f4873094946b2b",
+      "receivedAt": "2026-01-18T21:28:40.577Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-356"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:45.571Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.05031890575253173,\"y\":0.4718250859290699},{\"x\":0.45888447822922485,\"y\":0.41080849086992133},{\"x\":0.10672927228979001,\"y\":0.24012211663784466},{\"x\":0.16020930519392762,\"y\":0.4167972201410939},{\"x\":0.5946646759031365,\"y\":0.5371662951275401}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "db8937da724aeccd68a40b79351408ceae51e7fff206f60765ac51d2f44e93bd",
+      "receivedAt": "2026-01-18T21:28:45.574Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-676"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:50.571Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.710699157322144,\"y\":0.37255541264018943},{\"x\":0.32762595705678044,\"y\":0.9533954824168976},{\"x\":0.46407578187616827,\"y\":0.9750382282077924},{\"x\":0.5810436140431033,\"y\":0.11576693528613602},{\"x\":0.06524009708385436,\"y\":0.7049625783276822}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "02808a5383751af180c455d1046b14cf2d497c2fc98028aec1c338f772a91a29",
+      "receivedAt": "2026-01-18T21:28:50.576Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-998"
+    },
+    "effectiveDateTime": "2026-01-18T21:28:55.570Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.3969433311273577,\"y\":0.2924382339809418},{\"x\":0.6941273952569268,\"y\":0.6385678463088701},{\"x\":0.7504038600327859,\"y\":0.8462826887963777},{\"x\":0.7879719515458923,\"y\":0.03243125663742563},{\"x\":0.4708006053477767,\"y\":0.5212862443735475}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "8d654d8cd227726c860e41ff65bf453c315d0d3fb09594a1d560b9fd1f6475ad",
+      "receivedAt": "2026-01-18T21:28:55.576Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-812"
+    },
+    "effectiveDateTime": "2026-01-18T21:29:00.570Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.6265712397442083,\"y\":0.2425178822004499},{\"x\":0.5566359833112738,\"y\":0.57688786264885},{\"x\":0.7736190389163448,\"y\":0.14981930889130946},{\"x\":0.9100388328830986,\"y\":0.07513342685949553},{\"x\":0.552065666110015,\"y\":0.9851850148764563}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "9e6ff98ac858067234f53d5876e43056ec552fec4b46404050bebf279cc1bee9",
+      "receivedAt": "2026-01-18T21:29:00.581Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-498"
+    },
+    "effectiveDateTime": "2026-01-18T21:29:05.571Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.46050172765639796,\"y\":0.2818749311986384},{\"x\":0.8720595701394228,\"y\":0.062077474292407064},{\"x\":0.38224657671803164,\"y\":0.861410581848689},{\"x\":0.5922837456459489,\"y\":0.9650497120307326},{\"x\":0.5361549751029637,\"y\":0.8510546272491757}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "cf716352865235b1ea733619876d31f47ab7916b28305da9879d75b5c4875ad1",
+      "receivedAt": "2026-01-18T21:29:05.577Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-764"
+    },
+    "effectiveDateTime": "2026-01-18T21:29:23.580Z",
+    "valueBoolean": true,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.794844270847872,\"y\":0.9484009981052886},{\"x\":0.7166221806620825,\"y\":0.9442324284608565},{\"x\":0.9921888973577663,\"y\":0.5426886702562324},{\"x\":0.5508649320853739,\"y\":0.4502301759395505},{\"x\":0.8190599903075968,\"y\":0.5052108931021428}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "5ea11c164cba3fb95873b9a281b1a58d30d74f919c82bf592f65abf66f470d4b",
+      "receivedAt": "2026-01-18T21:29:23.592Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-033"
+    },
+    "effectiveDateTime": "2026-01-18T21:30:23.577Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.34268504057347327,\"y\":0.24222270373435328},{\"x\":0.8624190937247379,\"y\":0.31440874315802436},{\"x\":0.007140821504132755,\"y\":0.932500093750774},{\"x\":0.24751172224786644,\"y\":0.6712250086451436},{\"x\":0.41987812517050405,\"y\":0.8595315351310936}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "a0099f1de85433b82bf3f29b274c0d486fd427b7edf8f80dba5635d495679ded",
+      "receivedAt": "2026-01-18T21:30:23.591Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-169"
+    },
+    "effectiveDateTime": "2026-01-18T21:30:40.895Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.2587833604610412,\"y\":0.6240329287300228},{\"x\":0.5002195080473018,\"y\":0.9769859192116253},{\"x\":0.389724266630029,\"y\":0.5499955513869931},{\"x\":0.4278890502213153,\"y\":0.19074008687043575},{\"x\":0.769595693961287,\"y\":0.5944045102131708}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "acd4b39fc036e5496189ae51058398a0dc38299a26bd2d1a49a5403cfad7b52b",
+      "receivedAt": "2026-01-18T21:30:40.943Z"
+    }
+  },
+  {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "text": "Fall detection"
+    },
+    "subject": {
+      "reference": "Patient/anonyme-162"
+    },
+    "effectiveDateTime": "2026-01-18T21:30:44.957Z",
+    "valueBoolean": false,
+    "component": [
+      {
+        "code": {
+          "text": "Posture keypoints"
+        },
+        "valueString": "[{\"x\":0.6669334412944341,\"y\":0.009800207056038679},{\"x\":0.34605430842422646,\"y\":0.9433832967569884},{\"x\":0.5419575142068159,\"y\":0.9854553376696602},{\"x\":0.19923690239827252,\"y\":0.008229351305627741},{\"x\":0.8752138396166219,\"y\":0.8532686496527295}]"
+      }
+    ],
+    "meta": {
+      "dataHash": "f70f9541aa29f5b549a4451aed7332917dbd338a4fe602ffd2fbf87bfcadf2f4",
+      "receivedAt": "2026-01-18T21:30:44.962Z"
+    }
+  }
+]
